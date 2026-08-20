@@ -1,0 +1,28 @@
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\bin\Debug\net10.0\BlockChain p31.exe
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\bin\Debug\net10.0\BlockChain p31.deps.json
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\bin\Debug\net10.0\BlockChain p31.runtimeconfig.json
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\bin\Debug\net10.0\BlockChain p31.dll
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\bin\Debug\net10.0\BlockChain p31.pdb
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.AssemblyInfoInputs.cache
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.AssemblyInfo.cs
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.csproj.CoreCompileInputs.cache
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.dll
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\refint\BlockChain p31.dll
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.pdb
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\BlockChain p31.genruntimeconfig.cache
+C:\Users\vova\source\repos\BlockChain p31\BlockChain p31\obj\Debug\net10.0\ref\BlockChain p31.dll
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\bin\Debug\net10.0\BlockChain p31.exe
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\bin\Debug\net10.0\BlockChain p31.deps.json
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\bin\Debug\net10.0\BlockChain p31.runtimeconfig.json
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\bin\Debug\net10.0\BlockChain p31.dll
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\bin\Debug\net10.0\BlockChain p31.pdb
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.AssemblyInfoInputs.cache
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.AssemblyInfo.cs
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.csproj.CoreCompileInputs.cache
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.dll
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\refint\BlockChain p31.dll
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.pdb
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\BlockChain p31.genruntimeconfig.cache
+C:\Users\vova\source\repos\dz - 5\BlockChain p31\obj\Debug\net10.0\ref\BlockChain p31.dll
